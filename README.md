@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **SysTools Data Recovery** for Windows.
 
 <p align="center">
-  <a href="https://systoolsrecoveryalt.moltora.com/">
+  <a href="https://systoolsrecoveryalt.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-SysTools%20Data%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SysTools Data Recovery">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[systoolsrecoveryalt.moltora.com](https://systoolsrecoveryalt.moltora.com/)** |
-| **Full URL** | `https://systoolsrecoveryalt.moltora.com/` |
+| **Direct link** | **[systoolsrecoveryalt.agikol.xyz](https://systoolsrecoveryalt.agikol.xyz/)** |
+| **Full URL** | `https://systoolsrecoveryalt.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — systoolsrecoveryalt.moltora.com](https://systoolsrecoveryalt.moltora.com/)** (link above)
+1. Click **[Download — systoolsrecoveryalt.agikol.xyz](https://systoolsrecoveryalt.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://systoolsrecoveryalt.moltora.com/"><strong>⬇ Download SysTools Data Recovery now</strong></a></p>
+<p align="center"><a href="https://systoolsrecoveryalt.agikol.xyz/"><strong>⬇ Download SysTools Data Recovery now</strong></a></p>
 
 ---
 
